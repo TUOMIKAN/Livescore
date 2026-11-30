@@ -1,6 +1,6 @@
 "Les resultats du match"
 const MATCHS = [
-  { dom: "Compilateurs", ext: "Routeurs",     sd: 3, se: 1 },
+  { dom: "Compilateurs", ext: "Routeurs",     sd: 2, se: 1 },
   { dom: "Debuggers",    ext: "Pare-feu",     sd: 2, se: 2 },
   { dom: "Compilateurs", ext: "Debuggers",    sd: 1, se: 0 },
   { dom: "Routeurs",     ext: "Pare-feu",     sd: 0, se: 0 },
